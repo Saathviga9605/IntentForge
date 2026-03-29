@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment — keep only examples
+.env
+.env.*
+!.env.example
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Build
+dist/
+build/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Windows — Git Bash creates a literal file called "nul" when scripts use
+# "2>nul" redirection (Git Bash treats it as a filename, not NUL device)
+nul
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# Coverage
+coverage/
+coverage.json
+
+# Temp files
+tmpclaude-*
+
+# Large dataset files
+intentforge/backend/dataset/*.csv
+backend/dataset/*.csv
+
+# Stray files
+"package (2).json"
